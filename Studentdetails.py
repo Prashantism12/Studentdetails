@@ -11,4 +11,4 @@ else:
   print("no input given-using default value :")
 print("script name:",script_name)
 print("student name:",name)
-prinr("roll no:",rollno)
+print("roll no:",rollno)
